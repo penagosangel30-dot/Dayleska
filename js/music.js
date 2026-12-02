@@ -2,7 +2,7 @@
 const Music = (() => {
     const T = [{ n: 'Creo en Ti', a: 'Reik', src: 'assets/audio/creo-en-ti.mp3', c: 'assets/images/portada-creo-en-ti.jpg' },
     { n: 'Cuando Nadie Ve', a: 'Morat', src: 'assets/audio/cuando-nadie-ve.mp3', c: 'assets/images/portada-cuando-nadie-ve.jpg' }];
-    const $ = s => document.querySelector(s), au = new Audio(); let i = 0, want = 0, vol = .7, missing = false, ft; au.preload = 'metadata'; au.volume = vol;
+    const $ = s => document.querySelector(s), au = new Audio(); let i = 0, want = 0, vol = .1, missing = false, ft; au.preload = 'metadata'; au.volume = vol;
     const say = m => $('#pst').textContent = m;
     function ui(p) { $('#player').classList.toggle('playing', p); $('#pp').textContent = p ? '❚❚' : '▶'; document.querySelectorAll('.trk button').forEach((b, j) => b.textContent = (j === i && p) ? 'Pausar' : 'Escuchar') }
     function load(k) {
