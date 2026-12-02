@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Una historia que todavía quiero escribir</title><meta name="theme-color" content="#09070B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/animations.css"></head>
+<body data-ch="0">
+<canvas id="fx"></canvas><div class="vignette"></div>
+<div id="progress"><i></i></div>
+
+<div id="player"><div class="cov"><img id="pcover" alt=""></div>
+ <div class="pi"><b id="pname"></b><small id="pst"></small>
+  <input id="pvol" type="range" min="0" max="1" step=".05" value=".7" aria-label="Volumen"></div>
+ <button id="pprev" aria-label="Anterior">⏮</button><button id="pp" aria-label="Reproducir o pausar">▶</button><button id="pnext" aria-label="Siguiente">⏭</button>
+ <span class="eq"><i></i><i></i><i></i></span></div>
+<button id="menuBtn" aria-label="Capítulos">☰</button><nav id="menu" hidden></nav>
+
+<main>
+<section class="chapter" id="c0" data-title="El comienzo"><div class="wrap">
+ <p class="l1 s" style="--d:.6s">Hay historias que merecen ser contadas de una manera diferente...</p>
+ <h1 class="name s" style="--d:3.4s">Dayleska,</h1>
+ <p class="l2 s" style="--d:5s">esta historia es para ti.</p>
+ <button class="cta s" style="--d:6.4s" data-go="1">Comenzar nuestra historia</button>
+ <p class="hint s" style="--d:7.2s">Cuando quieras, puedes activar la música desde el reproductor de arriba.</p>
+</div></section>
+
+<section class="chapter" id="c1" data-title="El tiempo de nuestra historia"><div class="wrap">
+ <h2 class="t s">El tiempo de una historia que siempre tendrá un lugar en mi corazón.</h2>
+ <p class="sub s" style="--d:.5s">Desde aquel 1 de mayo de 2026, comenzaron a existir recuerdos, momentos y sentimientos que hoy forman parte de mi historia.</p>
+ <div id="counter" class="s" style="--d:1s"></div>
+</div></section>
+
+<section class="chapter" id="c2" data-title="Nuestros recuerdos"><div class="wrap">
+ <h2 class="t s">Nuestros recuerdos</h2><p class="sub s" style="--d:.4s">Toca una fotografía para verla en grande.</p>
+ <div id="gallery"></div>
+ <h3 class="t2">Línea de tiempo</h3><div id="timeline"></div>
+</div></section>
+
+<section class="chapter" id="c3" data-title="Lo que nunca te dije"><div class="wrap">
+ <h2 class="t s">Lo que nunca te dije</h2>
+ <div id="letter" class="paper s" style="--d:.5s">
+  <p class="ln">Dayleska:</p>
+  <p class="ln">He escrito esta carta muchas veces en mi cabeza, y casi siempre me faltaban las palabras. Hoy prefiero que sean sencillas, aunque no sean perfectas.</p>
+  <p class="ln">Reconozco que cometí errores. Sé que pude haberte lastimado, y no quiero justificarlos ni explicarlos como si eso pudiera cambiar lo que sentiste. Lo que sentiste fue real, y merece ser escuchado sin excusas.</p>
+  <p class="ln">Entiendo que pedir perdón no lo soluciona todo. Un perdón no borra lo ocurrido ni te obliga a nada. No puedo cambiar el pasado; sí puedo trabajar en mí y cambiar la forma en que actúo desde hoy.</p>
+  <p class="ln">Por eso no quiero hacerte promesas vacías. Las promesas se dicen en un instante, y la confianza se construye día tras día. Prefiero demostrarte con hechos, poco a poco, lo que significas para mí.</p>
+  <p class="ln">Hay cosas que nunca supe decirte bien: que valoro lo que vivimos, que me importa cómo te sientes, y que quiero aprender a cuidar de ti y de lo que compartimos con más atención y respeto.</p>
+  <p class="ln">Si algún día decides darme la oportunidad de recuperar tu confianza, la recibiré con humildad y paciencia. Y si necesitas tiempo, o tu respuesta es distinta, también lo voy a respetar.</p>
+  <p class="ln">Gracias por leerme.</p>
+  <p class="ln sig">— Angel</p>
+ </div>
+ <button id="showAll" class="ghost">Mostrar toda la carta</button>
+</div></section>
+
+<section class="chapter" id="c4" data-title="Lo que estoy dispuesto a cambiar"><div class="wrap">
+ <h2 class="t s">No quiero que mis palabras hablen por mí. Quiero que mis acciones lo hagan.</h2>
+ <div id="vows">
+  <div class="vow rv"><em>01</em><b>Reconocer mis errores</b><p>Aprender a verlos y a nombrarlos sin excusas.</p></div>
+  <div class="vow rv"><em>02</em><b>Escucharte</b><p>Comprender de verdad lo que sientes, no solo oírlo.</p></div>
+  <div class="vow rv"><em>03</em><b>Respetar</b><p>Tus emociones y tus decisiones, incluso cuando duelan.</p></div>
+  <div class="vow rv"><em>04</em><b>Trabajar en mí</b><p>Ser una mejor persona, un día a la vez.</p></div>
+  <div class="vow rv"><em>05</em><b>Ganar tu confianza</b><p>Con acciones y constancia, no con discursos.</p></div>
+  <div class="vow rv"><em>06</em><b>No repetir lo que te lastimó</b><p>Y estar atento para no volver a hacerlo.</p></div>
+ </div>
+ <p class="sub">Esto no es magia: es esfuerzo diario.</p>
+</div></section>
+
+<section class="chapter" id="c5" data-title="Las canciones"><div class="wrap">
+ <h2 class="t s">Las canciones que cuentan nuestra historia</h2>
+ <p class="sub s" style="--d:.4s">“Creo en Ti” acompaña la apertura y la carta. “Cuando Nadie Ve” acompaña los recuerdos.</p>
+ <div id="tracks" class="s" style="--d:.8s"></div>
+</div></section>
+
+<section class="chapter" id="c6" data-title="Una historia que todavía quiero escribir"><div class="wrap">
+ <p class="fl">Dayleska, no puedo pedirte que olvides lo que pasó ni pretender que unas palabras solucionen todo.</p>
+ <p class="fl">Sé que cometí errores y entiendo que recuperar la confianza requiere tiempo, paciencia y acciones.</p>
+ <p class="fl">No quiero prometerte una historia perfecta. Quiero demostrarte que puedo aprender de mis errores y hacer las cosas de una manera diferente.</p>
+ <p class="fl">Quiero que me permitas demostrarte con hechos que puedo cambiar, si tú también lo deseas.</p>
+ <p class="fq">Porque hay historias que, a pesar de sus dificultades, todavía merecen ser escritas con amor, respeto y sinceridad.</p>
+ <div id="end"><h2>Gracias por llegar hasta aquí, Dayleska. ❤️</h2><button id="again" class="ghost">Volver al comienzo</button></div>
+</div></section>
+</main>
+
+<div id="navbar"><button id="prev">← Anterior</button><span id="count"></span><button id="next">Continuar →</button></div>
+<div id="lb" hidden><button id="lbx" aria-label="Cerrar">✕</button><button id="lbp" aria-label="Anterior">‹</button>
+ <figure><img id="lbi" alt=""><div id="lbm" hidden></div><figcaption id="lbc"></figcaption></figure><button id="lbn" aria-label="Siguiente">›</button></div>
+<script src="js/counter.js"></script><script src="js/music.js"></script><script src="js/gallery.js"></script><script src="js/main.js"></script>
+</body></html>
